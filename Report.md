@@ -93,7 +93,11 @@ https://www.gliffy.com/go/share/s5a7eev4xejnkwg1iu9o
 Диаграмма основных функций создания (товара, заказа, платежа)<br/>
 https://www.gliffy.com/go/share/sf5oqwkw2qmttyiksqfn
 
-  
+Диаграмма функция создания и оформления заказов<br/>
+https://www.gliffy.com/go/share/s66k02ttuqwyp5onwq10
+
+Диаграмма функции предзаказа<br/>
+https://www.gliffy.com/go/share/slt8c7hloykqvwdpm5oc
 
 ## Пункт №5. Проектирование слоя бизнес-логики
 ### Сравнительный анализ и выбор архитектурного шаблона уровня бизнес-логики
